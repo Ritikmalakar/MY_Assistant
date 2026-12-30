@@ -9,7 +9,7 @@ import { useSelector } from 'react-redux'
 import Customize from './pages/Customize'
 import Customize2 from './pages/Customize2'
 
-export const serverUrl = "http://localhost:1111"
+export const serverUrl = "https://my-assistant-bv0y.onrender.com"
 
 function App() {
   const { userData, isLoading } = useSelector(state => state.user)
